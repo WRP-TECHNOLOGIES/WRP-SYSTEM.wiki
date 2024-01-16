@@ -91,4 +91,10 @@ Seznam námi doporučovaných hostingů:
   "NAKUP_A_PRONAJEM_DOMU_CHANNEL_ID": "ID CHANNELU DO KTERÉHO SE POSÍLÁ EMBED S MOŽNOSTÍ ZAKOUPENÍ NEBO PRONÁJMU DOMU",
 
   "START_CHANNEL_ID": "ID CHANNELU DO KTERÉHO SE POSÍLÁ EMBED S MOŽNOSTÍ REGISTRACE CHARAKTERU",
-  "OVERENICHARAKTERU_CHANNEL_ID": "ID CHANNELU DO KTERÉHO SE POSÍLÁ EMBED S MOŽNOSTÍ SCHVÁLIT CHARAKTER"```
+  "OVERENICHARAKTERU_CHANNEL_ID": "ID CHANNELU DO KTERÉHO SE POSÍLÁ EMBED S MOŽNOSTÍ SCHVÁLIT CHARAKTER"
+```
+ 3. Nastavení client-secret pro tabulku s frakcemi
+### [Udělejte to co je v tomto youtube videu 0:30 - 4:39](https://www.youtube.com/watch?v=PFJNJQCU_lo&ab_channel=JamesGrimshaw)
+Soubor který jste stáhli přejmenujte na `client-secret.json` a vložte ho do složky `nastaveni/`
+ 4. **Spusťte bota! (nyní by jste měli mít hotovo)**
+# **NECHÁPETE TOTO A NECHCE SE VÁM TO DĚLAT?** Kontaktujte nás, ke každému zakoupení WRP-SYSTEM máte nastavení od nás zdarma!
